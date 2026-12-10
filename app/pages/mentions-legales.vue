@@ -83,7 +83,7 @@ useSeoMeta({
               </p>
 
               <p>Entreprise individuelle</p>
-              <p>SIRET : 994 074 458 00010</p>
+              <p>SIRET : 994 074 458 00013</p>
               <p>11 rue de la Gare, 80360 Guillemont, France</p>
 
               <p>
