@@ -1,7 +1,7 @@
 import {
   isThemedSession,
   SESSION_TYPES,
-} from "../../shared/utils/reservation-duration.js";
+} from "#shared/utils/reservation-duration.js";
 
 const normalizeSummary = (value) =>
   String(value || "")
