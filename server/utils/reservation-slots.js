@@ -1,4 +1,4 @@
-import { getReservationDurationMs } from "../../shared/utils/reservation-duration.js";
+import { getReservationDurationMs } from "#shared/utils/reservation-duration.js";
 import {
   getAvailabilitySessionType,
   isReservationAvailabilityEvent,

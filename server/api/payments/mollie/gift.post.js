@@ -1,4 +1,4 @@
-import { getGiftOffers } from '../../../../shared/utils/gift-offers.js';
+import { getGiftOffers } from '#shared/utils/gift-offers.js';
 import { randomUUID } from "node:crypto";
 
 import {

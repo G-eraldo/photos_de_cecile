@@ -72,11 +72,6 @@ export default defineNuxtConfig({
 
   css: ["~/assets/css/main.css"],
 
-  nitro: {
-    alias: {
-      "#shared": "./shared/utils",
-    },
-  },
 
   vite: {
     plugins: [tailwindcss()],

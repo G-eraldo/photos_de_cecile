@@ -3,7 +3,7 @@ import { randomUUID } from "node:crypto";
 import {
   getReservationDurationMs,
   getReservationSessionType,
-} from "../../../../shared/utils/reservation-duration.js";
+} from "#shared/utils/reservation-duration.js";
 import {
   getGoogleAccessToken,
   listCalendarEvents,
