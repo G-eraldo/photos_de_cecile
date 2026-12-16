@@ -1,6 +1,7 @@
 const LEGACY_PAGES = {
   "/tarifs": "/prestations",
   "/prestations-1": "/prestations",
+  "/tirages": "/tirage-photo",
 };
 
 export default defineEventHandler((event) => {
