@@ -67,8 +67,16 @@ if (!pending.value && !product.value && !error.value) {
 
 useSeoMeta({
   title: () => product.value ? `${product.value.titre}` : 'Tirage photo',
-  description: () => product.value?.accroche || 'Découvrez les tirages photo d’art des Photos de Cécile, imprimés à Amiens.',
+  description: () => metaDescription(product.value),
 })
+
+// L'accroche Strapi est identique d'un papier à l'autre : la description du produit rend chaque extrait unique.
+function metaDescription(item) {
+  const text = (item?.description || item?.accroche || '').replace(/\s+/g, ' ').trim()
+  if (!text) return 'Découvrez les tirages photo d’art des Photos de Cécile, imprimés à Amiens.'
+  if (text.length <= 158) return text
+  return `${text.slice(0, 157).replace(/\s+\S*$/, '')}…`
+}
 
 useSchemaOrg([computed(() => {
   if (!product.value) return null

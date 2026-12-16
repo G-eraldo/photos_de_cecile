@@ -7,7 +7,7 @@ import Instagram from '~/components/accueil/Instagram.vue';
 definePageMeta({ layout: 'default' })
 
 useSeoMeta({
-  title: 'Photographe à Amiens',
+  title: 'Photographe à Amiens : mariage, famille, grossesse',
   description: 'Les Photos de Cécile, photographe à Amiens : grossesse, naissance, famille, couple, mariage, baptême et animaux, en lumière naturelle.',
 })
 </script>
