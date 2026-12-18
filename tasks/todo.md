@@ -610,6 +610,7 @@ Revue du 19 décembre 2026 : sur l’accueil mobile simulé, les images chargée
 - [x] Corriger l’ordre des titres et servir les images restantes en WebP.
 - [x] Vérifier le build, les tests et Lighthouse.
 - [x] Boutons : couleur d’origine conservée, à la demande de Geraldo.
-- [ ] Activer la compression des fichiers en production, après confirmation.
+- [x] Activer la compression des fichiers CSS et JavaScript (`nitro.compressPublicAssets`, confirmé).
+- [ ] Activer la compression du HTML dans Dokploy.
 
 Revue du 19 décembre 2026 : Lighthouse mobile local donne 100 en accessibilité sur sept des neuf pages contrôlées. Contact et Prestations restent à 96 à cause du bouton par défaut.
