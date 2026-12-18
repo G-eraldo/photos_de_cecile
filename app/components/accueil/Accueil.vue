@@ -10,6 +10,7 @@
         <NuxtImg src="https://media-photodececile.lafabriqueducode.fr/7_74ede68670.png"
           alt="Photographe professionnelle à Amiens, lumière naturelle"
           width="1800" height="1200" format="webp" loading="eager" fetchpriority="high"
+          sizes="sm:640px md:100vw lg:100vw xl:100vw 2xl:100vw" :preload="{ fetchPriority: 'high' }"
           class="h-full w-full object-cover" />
         <div class="absolute inset-0 bg-linear-to-b from-[rgba(70,48,38,0.20)] to-[rgba(45,32,26,0.55)]" />
       </div>

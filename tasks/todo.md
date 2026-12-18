@@ -593,3 +593,12 @@ Revue : les commits `ajout page maintenance`, `maintenance 2` et `final` sont an
 - [x] Appliquer les correctifs transitifs compatibles et vérifier les builds.
 
 Revue : Strapi 5.60.0 et Nuxt 4.6.3 sont installés ; les deux projets demandent Node 24.22.1 via `.nvmrc` et `engines`. L’audit CMS passe de 51 alertes (8 critiques) à 32 (aucune critique) après `npm audit fix`. Les alertes restantes concernent surtout les dépendances Strapi sans correctif compatible ; ne pas lancer `npm audit fix --force`, qui propose notamment Strapi 4.26.2. Le site conserve 9 alertes faibles liées à `deepmerge` dans les dépendances Nuxt. Le test du site et les deux builds passent sous Node 24.22.1 ; la commande de test CMS ne découvre aucun test. Le build Nuxt local signale l’indisponibilité réseau des fournisseurs de polices.
+
+## Performance mobile — images
+
+- [x] Servir la photo du hero et des bandeaux à la taille de l’écran, avec préchargement.
+- [x] Passer les photos du bloc formules, d’Instagram et du bon cadeau par `NuxtImg` (WebP redimensionné).
+- [x] Vérifier le build, les tests et le poids mobile.
+- [x] Porter le cache `_ipx` de 5 minutes à 30 jours dans `nuxt.config.ts` (confirmé).
+
+Revue du 19 décembre 2026 : sur l’accueil mobile simulé, les images chargées passent de 12 627 à 141 Kio. `npm test` et `npm run build` passent. Le score PageSpeed reste à mesurer après déploiement.

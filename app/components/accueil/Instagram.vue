@@ -40,8 +40,8 @@ const photos = [
 
       <div class="grid grid-cols-3 gap-2.5 sm:gap-4">
         <div v-for="photo in photos" :key="photo.src" class="aspect-square overflow-hidden bg-[#e6dfdd]">
-          <img :src="photo.src" :alt="photo.alt" width="900" height="1350" loading="lazy" decoding="async"
-            :class="['h-full w-full object-cover transition duration-700 group-hover:scale-105', photo.position]">
+          <NuxtImg :src="photo.src" :alt="photo.alt" width="240" height="360" format="webp" loading="lazy" decoding="async"
+            :class="['h-full w-full object-cover transition duration-700 group-hover:scale-105', photo.position]" />
         </div>
       </div>
     </a>
