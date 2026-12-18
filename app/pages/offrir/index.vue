@@ -126,9 +126,9 @@ async function submitGiftCard() {
         <div class="grid items-start gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(360px,0.7fr)] lg:gap-18">
           <div class="lg:sticky lg:top-28 lg:self-start">
             <div class="aspect-4/5 overflow-hidden bg-[#ddd4c9] shadow-sm">
-              <img src="https://media-photodececile.lafabriqueducode.fr/DSC_01434_3ae18f4bf0.jpeg"
-                alt="Aperçu du bon cadeau personnalisé" width="6336" height="9504" decoding="async"
-                class="h-full w-full object-cover">
+              <NuxtImg src="https://media-photodececile.lafabriqueducode.fr/DSC_01434_3ae18f4bf0.jpeg"
+                alt="Aperçu du bon cadeau personnalisé" width="520" height="780" format="webp" decoding="async"
+                class="h-full w-full object-cover" />
             </div>
             <p class="mt-3 text-center text-xs text-[#806957]">{{ deliveryMessage }}</p>
           </div>

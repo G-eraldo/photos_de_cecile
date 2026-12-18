@@ -45,6 +45,7 @@ export default defineNuxtConfig({
 
   image: {
     domains: ["media-photodececile.lafabriqueducode.fr", "res.cloudinary.com"],
+    ipx: { http: { maxAge: 60 * 60 * 24 * 30 } },
   },
 
   sitemap: {
