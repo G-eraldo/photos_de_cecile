@@ -46,14 +46,14 @@ onBeforeUnmount(() => {
 
 <template>
   <Card class="mx-auto mt-32 max-w-xl p-6 text-center">
-    <div v-if="pending" class="py-8 text-[#9e8b8b]">Vérification de votre paiement…</div>
+    <div v-if="pending" class="py-8 text-[#6d5b4e]">Vérification de votre paiement…</div>
     <div v-else-if="error" class="py-8 text-red-600">Impossible de retrouver cette commande.</div>
     <div v-else-if="isConfirmed" class="space-y-4 py-4">
       <CheckCircle2 class="mx-auto h-12 w-12 text-green-600" />
       <CardTitle class="font-playfair text-2xl text-[#613213]">Votre commande est confirmée</CardTitle>
       <CardDescription>Votre paiement a été reçu. Votre facture vient de vous être envoyée par e-mail et votre tirage
         sera préparé avec soin.</CardDescription>
-      <p class="text-sm text-[#9e8b8b]">Redirection vers les tirages dans quelques secondes…</p>
+      <p class="text-sm text-[#6d5b4e]">Redirection vers les tirages dans quelques secondes…</p>
       <Button as-child variant="outline">
         <NuxtLink to="/tirage-photo">Revenir aux tirages</NuxtLink>
       </Button>

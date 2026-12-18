@@ -58,8 +58,8 @@ onMounted(() => {
             </div>
 
             <div v-if="reviewsEnabled && !reviewsLoadFailed" ref="reviewsHost" class="min-h-24" />
-            <p v-else-if="reviewsLoadFailed" class="text-center text-sm leading-6 text-[#676463]">Les avis sont momentanément indisponibles.</p>
-            <p v-else-if="consent === 'rejected'" class="text-center text-sm leading-6 text-[#676463]">Les avis tiers ne sont pas affichés, conformément à votre choix.</p>
+            <p v-else-if="reviewsLoadFailed" class="text-center text-sm leading-6 text-[#6d5b4e]">Les avis sont momentanément indisponibles.</p>
+            <p v-else-if="consent === 'rejected'" class="text-center text-sm leading-6 text-[#6d5b4e]">Les avis tiers ne sont pas affichés, conformément à votre choix.</p>
 
         </div>
 

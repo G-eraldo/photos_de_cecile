@@ -602,3 +602,14 @@ Revue : Strapi 5.60.0 et Nuxt 4.6.3 sont installés ; les deux projets demandent
 - [x] Porter le cache `_ipx` de 5 minutes à 30 jours dans `nuxt.config.ts` (confirmé).
 
 Revue du 19 décembre 2026 : sur l’accueil mobile simulé, les images chargées passent de 12 627 à 141 Kio. `npm test` et `npm run build` passent. Le score PageSpeed reste à mesurer après déploiement.
+
+## Accessibilité et images restantes
+
+- [x] Foncer les textes trop clairs avec le brun `#6d5b4e` déjà utilisé sur le site.
+- [x] Rendre le menu lisible sur les pages sans photo et sur les photos claires.
+- [x] Corriger l’ordre des titres et servir les images restantes en WebP.
+- [x] Vérifier le build, les tests et Lighthouse.
+- [ ] Foncer le bouton par défaut (`components/ui/button`), après confirmation.
+- [ ] Activer la compression des fichiers en production, après confirmation.
+
+Revue du 19 décembre 2026 : Lighthouse mobile local donne 100 en accessibilité sur sept des neuf pages contrôlées. Contact et Prestations restent à 96 à cause du bouton par défaut.

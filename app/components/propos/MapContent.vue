@@ -1,17 +1,17 @@
 <script setup>
-import { Card, CardContent, CardTitle } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import Maps from './Maps.vue';
 </script>
 
 <template>
   <Card class="mx-auto mt-10 max-w-5xl bg-white/90 p-4 shadow-lg backdrop-blur-sm md:p-8">
-    <CardTitle class="text-2xl md:text-3xl font-bold mb-6 font-playfair md:mb-8 text-[#613213] text-center">
+    <h2 class="leading-none text-2xl md:text-3xl font-bold mb-6 font-playfair md:mb-8 text-[#613213] text-center">
       Envie d'immortaliser vos moments ?
-    </CardTitle>
+    </h2>
     <div class="flex flex-col md:flex-row gap-8 md:gap-12">
       <div class="w-full md:w-1/2">
-        <div class="space-y-6 md:space-y-8 text-[#9e8b8b] text-base md:text-lg">
+        <div class="space-y-6 md:space-y-8 text-[#6d5b4e] text-base md:text-lg">
           <p class="leading-relaxed">
             Contactez-moi dès aujourd'hui pour discuter de vos idées et
             planifier une séance photo qui vous ressemble.
@@ -30,7 +30,7 @@ import Maps from './Maps.vue';
         </div>
       </div>
       <div class="w-full md:w-1/2 space-y-4 md:space-y-6">
-        <CardContent class="text-[#9e8b8b] font-playfair text-base md:text-lg">
+        <CardContent class="text-[#6d5b4e] font-playfair text-base md:text-lg">
           <Button as-child class="w-full mt-3">
             <NuxtLink to="/contact" class="w-full text-lg md:text-xl">
               Contactez-moi

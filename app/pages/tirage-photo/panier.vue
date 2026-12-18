@@ -116,9 +116,9 @@ async function checkout() {
               <div>
                 <h2 class="font-playfair text-xl">{{ item.titre }}</h2>
                 <p class="mt-1 text-sm text-[#6d5b4e]">{{ item.format }} · {{ item.photo?.filename }}</p>
-                <p v-if="Object.keys(item.options || {}).length" class="mt-1 text-xs text-[#806957]">{{ Object.entries(item.options).map(([name, value]) => `${name} : ${value}`).join(' · ') }}</p>
+                <p v-if="Object.keys(item.options || {}).length" class="mt-1 text-xs text-[#6d5b4e]">{{ Object.entries(item.options).map(([name, value]) => `${name} : ${value}`).join(' · ') }}</p>
               </div>
-              <button type="button" class="text-[#806957] hover:text-red-700" :aria-label="`Retirer ${item.titre}`" @click="cart.removeItem(item.id)">
+              <button type="button" class="text-[#6d5b4e] hover:text-red-700" :aria-label="`Retirer ${item.titre}`" @click="cart.removeItem(item.id)">
                 <Trash2 class="size-4" />
               </button>
             </div>

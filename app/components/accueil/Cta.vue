@@ -21,7 +21,7 @@ import { Button } from '@/components/ui/button';
           Vous trouverez tous les renseignements concernant les tarifs
           des différentes prestations dans cette rubrique.
         </p>
-        <Button as-child class="mt-8 bg-[#9E8B8B] px-7 py-6 text-white hover:bg-[#5A3419]">
+        <Button as-child class="mt-8 bg-[#786b68] px-7 py-6 text-white hover:bg-[#5A3419]">
           <NuxtLink to="/prestations">Tarifs</NuxtLink>
         </Button>
       </div>

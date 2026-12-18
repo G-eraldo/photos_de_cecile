@@ -51,7 +51,7 @@ const products = computed(() => {
         description="Imprimé en France dans mon atelier, sur du papier Français de qualité premium." />
       <div class="mx-auto grid max-w-6xl items-start gap-10 px-6 md:grid-cols-2 md:gap-20 xl:px-0">
         <div class="order-2 md:order-1">
-          <p class="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-[#9e8b8b]">Vos souvenirs prennent vie</p>
+          <p class="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-[#6d5b4e]">Vos souvenirs prennent vie</p>
           <h2 class="max-w-lg font-playfair text-4xl leading-[1.08] text-[#613213] md:text-5xl">
             À travers des impressions de qualité et un travail minutieux
           </h2>
@@ -70,7 +70,7 @@ const products = computed(() => {
         </div>
         <div class="order-1 aspect-4/5 overflow-hidden md:order-2">
           <NuxtImg src="https://media-photodececile.lafabriqueducode.fr/suijin_50252f2f86.png"
-            alt="Tirages photo sur papier d'art" class="h-full w-full object-cover" sizes="sm:100vw md:50vw" />
+            alt="Tirages photo sur papier d'art" format="webp" loading="lazy" class="h-full w-full object-cover" sizes="sm:100vw md:50vw" />
         </div>
       </div>
     </section>
@@ -139,10 +139,10 @@ const products = computed(() => {
       <Card class="mx-auto grid max-w-5xl gap-0! overflow-hidden! border-[#d8cec6]! bg-white! p-0! md:grid-cols-2">
         <div class="aspect-square overflow-hidden md:aspect-auto md:h-full">
           <NuxtImg src="https://media-photodececile.lafabriqueducode.fr/format_uj2t7c_b6af234f5a.webp"
-            alt="Détail d'un tirage photo" class="h-full w-full object-cover" sizes="sm:100vw md:50vw" />
+            alt="Détail d'un tirage photo" format="webp" loading="lazy" class="h-full w-full object-cover" sizes="sm:100vw md:50vw" />
         </div>
         <div class="px-7 py-10 md:px-12 md:py-14">
-          <p class="text-xs uppercase tracking-[0.24em] text-[#907762]">Un détail qui change tout</p>
+          <p class="text-xs uppercase tracking-[0.24em] text-[#6d5b4e]">Un détail qui change tout</p>
           <h2 class="mt-3 font-playfair text-4xl leading-tight md:text-5xl">À toucher, à garder, à transmettre.</h2>
           <p class="mt-6 leading-7 text-[#6d5b4e]">Chaque commande est préparée avec attention. Le papier, le format et
             les finitions sont là pour que vos photos deviennent de vrais objets de mémoire.</p>

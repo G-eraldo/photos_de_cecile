@@ -32,7 +32,7 @@ const photos = [
           <span class="block italic"><span class="inline-block border-b border-[#9e8b8b]">Instagram</span></span>
         </p>
         <span
-          class="mt-6 inline-flex items-center gap-2  pb-1 text-sm tracking-wide text-[#786b68] transition-colors duration-300 group-hover:text-[#5A3419]">
+          class="mt-6 inline-flex items-center gap-2  pb-1 text-sm tracking-wide text-[#6d5b4e] transition-colors duration-300 group-hover:text-[#5A3419]">
           <InstagramIcon class="size-4" aria-hidden="true" />
           @lesphotosdececile80
         </span>

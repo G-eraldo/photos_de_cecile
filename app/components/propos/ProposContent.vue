@@ -1,20 +1,20 @@
 <script setup>
-import { Card, CardContent, CardTitle } from '@/components/ui/card';
+import { Card, CardContent } from '@/components/ui/card';
 </script>
 
 <template>
   <Card class="mx-auto max-w-5xl p-4 md:p-6">
-    <CardTitle class="mb-4 font-playfair text-2xl font-bold text-[#613213] md:text-3xl">
+    <h2 class="leading-none mb-4 font-playfair text-2xl font-bold text-[#613213] md:text-3xl">
       Un petit bout de moi
-    </CardTitle>
+    </h2>
     <div class="flex flex-col md:flex-row gap-6">
       <div class="w-full md:w-1/2 aspect-3/4 md:aspect-video">
         <NuxtImg
           src="https://media-photodececile.lafabriqueducode.fr/Les_photos_de_Cecile_sysncy_57d26849ce.jpg"
-          class="w-full h-full object-cover object-top rounded-lg shadow-2xl" alt="Photo de profil" width="500"
+          class="w-full h-full object-cover object-top rounded-lg shadow-2xl" alt="Photo de profil" format="webp" width="500"
           height="500" />
       </div>
-      <CardContent class="w-full md:w-1/2 text-[#9e8b8b] leading-8 font-playfair py-4 md:py-8 text-base md:text-lg">
+      <CardContent class="w-full md:w-1/2 text-[#6d5b4e] leading-8 font-playfair py-4 md:py-8 text-base md:text-lg">
         <p class="hover:text-[#613213] transition-colors duration-300 mb-5 text-justify">
           J'ai commencé à m'intéresser à la photographie à l'âge de 17 ans.
           J'ai passé de nombreuses années à essayer toutes sortes de

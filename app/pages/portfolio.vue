@@ -383,7 +383,7 @@ const featuredLayouts = [
 
       <div
         v-else-if="!photosCount"
-        class="mx-auto max-w-xl rounded-2xl border border-[#e9ded8] bg-[#fdfaf8] px-6 py-10 text-center text-[#786b68]"
+        class="mx-auto max-w-xl rounded-2xl border border-[#e9ded8] bg-[#fdfaf8] px-6 py-10 text-center text-[#6d5b4e]"
       >
         Les premières photos du portfolio arrivent bientôt.
       </div>
@@ -554,7 +554,7 @@ const featuredLayouts = [
           >
             <p
               v-if="loadingMore"
-              class="text-center text-sm text-[#9e8b8b]"
+              class="text-center text-sm text-[#6d5b4e]"
             >
               Chargement des photos…
             </p>
@@ -570,7 +570,7 @@ const featuredLayouts = [
 
             <p
               v-else-if="!hasMorePhotos && currentPage > 1"
-              class="text-center text-sm text-[#9e8b8b]"
+              class="text-center text-sm text-[#6d5b4e]"
             >
               Vous avez découvert toutes les photos.
             </p>
@@ -578,7 +578,7 @@ const featuredLayouts = [
         </section>
 
         <p
-          class="mt-12 flex items-center justify-center gap-2 px-5 text-center text-sm text-[#9e8b8b]"
+          class="mt-12 flex items-center justify-center gap-2 px-5 text-center text-sm text-[#6d5b4e]"
         >
           <Images class="size-4 shrink-0" />
 

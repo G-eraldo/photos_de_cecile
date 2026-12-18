@@ -1,6 +1,6 @@
 <script setup>
 import { Button } from '@/components/ui/button';
-import { Card, CardDescription, CardTitle } from '@/components/ui/card';
+import { Card, CardDescription } from '@/components/ui/card';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -281,7 +281,7 @@ const formatPrice = (price) => Number(price).toLocaleString('fr-FR', {
   <Card class="mx-auto max-w-2xl p-4 md:p-6">
     <div class="flex items-center gap-3 mb-4">
       <CalendarDays class="h-6 w-6 text-[#613213]" />
-      <CardTitle class="font-playfair text-2xl font-bold text-[#613213] md:text-3xl">Préparons votre séance</CardTitle>
+      <h2 class="leading-none font-playfair text-2xl font-bold text-[#613213] md:text-3xl">Préparons votre séance</h2>
     </div>
     <CardDescription class="mb-6 text-[#676463]">
       Les créneaux affichés sont ceux définis par Cécile dans son agenda et seront confirmés après vérification.
@@ -387,7 +387,7 @@ const formatPrice = (price) => Number(price).toLocaleString('fr-FR', {
         </div>
         <p class="mt-3 text-xs">Les dates en surbrillance sont disponibles. Horaires de Paris.</p>
         <p v-if="loadingCalendar" class="mt-2 text-sm">Chargement des disponibilités…</p>
-        <p v-if="calendarError" class="text-sm text-red-500">Les disponibilités sont momentanément indisponibles.</p>
+        <p v-if="calendarError" class="text-sm text-red-600">Les disponibilités sont momentanément indisponibles.</p>
       </div>
       <div class="grid gap-2">
         <Label>Créneau souhaité <span v-if="selectedDateLabel">— {{ selectedDateLabel }}</span></Label>
@@ -413,7 +413,7 @@ const formatPrice = (price) => Number(price).toLocaleString('fr-FR', {
               conditions de vente
             </NuxtLink>
             de la prestation.
-            <span class="text-red-500">*</span>
+            <span class="text-red-600">*</span>
           </label>
         </div>
 
@@ -423,10 +423,10 @@ const formatPrice = (price) => Number(price).toLocaleString('fr-FR', {
 
           <p class="mb-3 text-sm font-medium text-[#613213]">
             Utilisation des photos sur les réseaux sociaux
-            <span class="text-red-500">*</span>
+            <span class="text-red-600">*</span>
           </p>
 
-          <p class="mb-4 text-xs leading-5 text-[#8F8C85]">
+          <p class="mb-4 text-xs leading-5 text-[#6d5b4e]">
             L’utilisation des photos sur les réseaux sociaux permet à la photographe
             de mettre en avant son travail.
           </p>
