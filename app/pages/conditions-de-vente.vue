@@ -37,7 +37,7 @@ useSeoMeta({
           Contrat de prestation photographique
         </p>
 
-        <p class="mt-2 text-xs text-[#8F8C85]">
+        <p class="mt-2 text-xs text-[#6d5b4e]">
           Entrepreneur individuel — SIRET : 93211664300010
         </p>
 
@@ -627,19 +627,19 @@ useSeoMeta({
             Les photos de Cécile
           </p>
 
-          <p class="mt-2 text-xs text-[#8F8C85]">
+          <p class="mt-2 text-xs text-[#6d5b4e]">
             DELLENBACH Cécile
           </p>
 
-          <p class="text-xs text-[#8F8C85]">
+          <p class="text-xs text-[#6d5b4e]">
             8 allée sablée — 80000 AMIENS
           </p>
 
-          <p class="text-xs text-[#8F8C85]">
+          <p class="text-xs text-[#6d5b4e]">
             0771773859 — lesphotosdececile80@gmail.com
           </p>
 
-          <p class="mt-1 text-xs text-[#8F8C85]">
+          <p class="mt-1 text-xs text-[#6d5b4e]">
             SIRET : 93211664300010
           </p>
 

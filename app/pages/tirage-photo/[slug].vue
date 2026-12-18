@@ -198,12 +198,12 @@ async function addToCart() {
       <AlertDescription>Ce tirage est momentanément indisponible.</AlertDescription>
     </Alert>
     <div v-else-if="product" class="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
-      <NuxtLink to="/tirage-photo" class="mb-8 inline-flex text-sm text-[#806957] transition hover:text-[#503d30]">←
+      <NuxtLink to="/tirage-photo" class="mb-8 inline-flex text-sm text-[#6d5b4e] transition hover:text-[#503d30]">←
         Retour aux tirages</NuxtLink>
       <div class="grid items-start gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(360px,0.7fr)] lg:gap-18">
         <div class="lg:sticky lg:top-28 lg:self-start">
           <div class="aspect-4/5 overflow-hidden bg-[#ddd4c9]">
-            <NuxtImg :src="product.galerieUrls[selectedImage]" :alt="product.titre" class="h-full w-full object-cover"
+            <NuxtImg :src="product.galerieUrls[selectedImage]" :alt="product.titre" format="webp" class="h-full w-full object-cover"
               sizes="sm:100vw lg:55vw" />
           </div>
           <div v-if="product.galerieUrls.length > 1" class="mt-4 flex gap-3">
@@ -211,14 +211,14 @@ async function addToCart() {
               class="h-20 w-16 overflow-hidden border-2"
               :class="selectedImage === index ? 'border-[#503d30]' : 'border-transparent'"
               :aria-label="`Afficher la photo ${index + 1}`" @click="selectedImage = index">
-              <NuxtImg :src="image" :alt="`${product.titre} – vue ${index + 1}`" class="h-full w-full object-cover" />
+              <NuxtImg :src="image" :alt="`${product.titre} – vue ${index + 1}`" format="webp" width="64" height="80" class="h-full w-full object-cover" />
             </button>
           </div>
         </div>
 
         <div class="max-w-xl p-7! lg:pt-4!">
           <p class="font-playfair text-2xl text-[#613213] md:text-3xl">{{ formatPrice(unitPrice) }} €</p>
-          <p class="mt-1 text-xs text-[#806957]">Prix unitaire selon le format et les finitions choisies.</p>
+          <p class="mt-1 text-xs text-[#6d5b4e]">Prix unitaire selon le format et les finitions choisies.</p>
           <p class="mt-8 leading-7 text-[#6d5b4e]">{{ product.description || product.accroche }}</p>
 
           <div v-if="product.caracteristiques?.length" class="mt-8 border-y border-[#d8cec1] py-7">
@@ -258,7 +258,7 @@ async function addToCart() {
               tirages et finaliser la commande depuis le panier.</p>
             <div class="mt-4 grid gap-2"><Label for="order-photo">Photo à imprimer</Label><Input id="order-photo"
                 type="file" accept="image/jpeg,image/png,image/webp,image/heic,image/heif" @change="selectPhoto" />
-              <p class="text-xs text-[#806957]">JPG, PNG, WebP ou HEIC. Votre photo est envoyée directement dans un
+              <p class="text-xs text-[#6d5b4e]">JPG, PNG, WebP ou HEIC. Votre photo est envoyée directement dans un
                 espace Cloudflare privé.</p>
             </div>
             <Button type="button" class="mt-6 w-full" :disabled="addingToCart" @click="addToCart">

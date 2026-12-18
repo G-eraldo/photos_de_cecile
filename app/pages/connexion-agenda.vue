@@ -115,7 +115,7 @@ onMounted(() => {
               required
               class="border-[#D9D2CF]"
             />
-            <p class="text-xs leading-5 text-[#8F8C85]">
+            <p class="text-xs leading-5 text-[#6d5b4e]">
               Il correspond à la variable serveur <code>GOOGLE_OAUTH_SETUP_SECRET</code>.
             </p>
           </div>
@@ -125,7 +125,7 @@ onMounted(() => {
           </Button>
         </form>
 
-        <ol v-if="!refreshToken" class="list-decimal space-y-2 pl-5 text-xs leading-5 text-[#8F8C85]">
+        <ol v-if="!refreshToken" class="list-decimal space-y-2 pl-5 text-xs leading-5 text-[#6d5b4e]">
           <li>Connecte-toi au compte Google de Cécile dans l’écran qui s’ouvre.</li>
           <li>Accepte l’accès à Google Agenda.</li>
           <li>Copie le token affiché ici dans <code>GOOGLE_REFRESH_TOKEN</code>, puis redéploie.</li>

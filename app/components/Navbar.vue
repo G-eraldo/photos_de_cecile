@@ -1,6 +1,6 @@
 <script setup>
 import { Menu, ShoppingBag, X } from 'lucide-vue-next'
-import { onMounted, onUnmounted, ref } from 'vue'
+import { computed, onMounted, onUnmounted, ref } from 'vue'
 import { cn } from '~/lib/utils'
 
 const menuItems = [
@@ -15,6 +15,11 @@ const menuItems = [
 const menuState = ref(false)
 const isScrolled = ref(false)
 const cart = useCartStore()
+const route = useRoute()
+
+// Pages ouvertes par une photo plein écran : le menu y est blanc, brun ailleurs
+const photoPages = ['/', '/a-propos', '/prestations', '/portfolio', '/tirage-photo', '/offrir', '/contact', '/reservation']
+const onPhoto = computed(() => !isScrolled.value && photoPages.includes(route.path.replace(/(.)\/$/, '$1')))
 
 const handleScroll = () => {
   isScrolled.value = window.scrollY > 50
@@ -36,7 +41,7 @@ onUnmounted(() => {
 
 <template>
   <header class="font-poppins">
-    <nav class="fixed left-0 top-0 z-50 w-full px-2">
+    <nav :class="cn('fixed left-0 top-0 z-50 w-full px-2', onPhoto && 'bg-linear-to-b from-black/45 to-transparent')">
 
       <div :class="cn(
         'mx-auto mt-2 px-4 transition-all duration-300 sm:px-6 lg:px-8',
@@ -50,9 +55,9 @@ onUnmounted(() => {
           <!-- LOGO + BURGER -->
           <div class="flex w-full items-center justify-between lg:w-auto">
 
-            <NuxtLink to="/" aria-label="Accueil" :class="cn(
+            <NuxtLink to="/" :class="cn(
               'flex items-center font-playfair text-xl transition-all duration-300 sm:text-2xl',
-              isScrolled
+              !onPhoto
                 ? 'text-[#5A3419] hover:text-[#C9A227]'
                 : 'text-white mix-blend-difference hover:text-white'
             )">
@@ -62,14 +67,14 @@ onUnmounted(() => {
             <div class="flex items-center gap-1 lg:hidden">
               <NuxtLink v-if="!cart.isEmpty" to="/tirage-photo/panier" aria-label="Panier" :class="cn(
                 'relative z-50 flex h-10 w-10 items-center justify-center rounded-lg transition-all duration-300',
-                isScrolled ? 'text-[#5A3419] hover:text-[#C9A227]' : 'text-white mix-blend-difference'
+                !onPhoto ? 'text-[#5A3419] hover:text-[#C9A227]' : 'text-white mix-blend-difference'
               )">
                 <ShoppingBag class="size-5" />
               </NuxtLink>
               <button type="button" :aria-label="menuState ? 'Fermer le menu' : 'Ouvrir le menu'"
                 :aria-expanded="menuState" :class="cn(
                   'relative z-50 flex h-10 w-10 items-center justify-center rounded-lg transition-all duration-300',
-                  isScrolled ? 'text-[#5A3419] hover:text-[#C9A227]' : 'text-white mix-blend-difference'
+                  !onPhoto ? 'text-[#5A3419] hover:text-[#C9A227]' : 'text-white mix-blend-difference'
                 )" @click="menuState = !menuState">
                 <X v-if="menuState" class="size-7" />
                 <Menu v-else class="size-7" />
@@ -87,7 +92,7 @@ onUnmounted(() => {
 
                 <NuxtLink :to="item.href" :class="cn(
                   'block font-medium font-playfair transition-all duration-300',
-                  isScrolled
+                  !onPhoto
                     ? 'text-[#5A3419] hover:text-[#C9A227]'
                     : 'text-white mix-blend-difference hover:text-white'
                 )">
@@ -98,7 +103,7 @@ onUnmounted(() => {
               <li v-if="!cart.isEmpty">
                 <NuxtLink to="/tirage-photo/panier" aria-label="Panier" :class="cn(
                   'flex h-9 w-9 items-center justify-center rounded-lg transition-all duration-300',
-                  isScrolled
+                  !onPhoto
                     ? 'text-[#5A3419] hover:text-[#C9A227]'
                     : 'text-white mix-blend-difference hover:text-white'
                 )">

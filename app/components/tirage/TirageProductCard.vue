@@ -10,7 +10,7 @@ defineProps({
 <template>
   <NuxtLink :to="`/tirage-photo/${product.slug}`" class="group block text-center">
     <div class="aspect-4/5 overflow-hidden bg-[#ddd4c9]">
-      <NuxtImg :src="product.imageUrl" :alt="product.titre"
+      <NuxtImg :src="product.imageUrl" :alt="product.titre" format="webp" loading="lazy"
         class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
         sizes="sm:50vw md:33vw lg:20vw" />
     </div>

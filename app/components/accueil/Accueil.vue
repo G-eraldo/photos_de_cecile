@@ -38,7 +38,7 @@
 
       <div class="mx-auto max-w-295">
 
-        <blockquote class="mx-auto mb-16 max-w-225 font-poppins text-[#786b68] md:mb-20">
+        <blockquote class="mx-auto mb-16 max-w-225 font-poppins text-[#6d5b4e] md:mb-20">
           <p class="text-[clamp(0.72rem,1.3vw,0.95rem)] font-semibold uppercase leading-loose tracking-[0.3em]">
             « La photographie est l’art de montrer de combien d’instants éphémères la vie est faite »
           </p>
@@ -81,7 +81,7 @@
         </h2>
 
         <div class="mx-auto my-5 h-px w-17.5 bg-[#676463]" />
-        <div class="mx-auto max-w-190 text-[1.1rem] leading-[1.85] text-[#676463]">
+        <div class="mx-auto max-w-190 text-[1.1rem] leading-[1.85] text-[#6d5b4e]">
 
           <p class="mb-5">
             Je suis une photographe qui se déplace chez vous pour réaliser

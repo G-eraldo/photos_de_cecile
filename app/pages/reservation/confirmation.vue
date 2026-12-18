@@ -49,7 +49,7 @@ const isFailed = computed(() => ['echoue', 'expire', 'annule'].includes(data.val
 
 <template>
   <Card class="mx-auto mt-32 max-w-xl p-6 text-center">
-    <div v-if="pending" class="py-8 text-[#9e8b8b]">Vérification de votre paiement…</div>
+    <div v-if="pending" class="py-8 text-[#6d5b4e]">Vérification de votre paiement…</div>
 
     <div v-else-if="error" class="py-8 text-red-600">
       Impossible de retrouver cette réservation.
@@ -60,7 +60,7 @@ const isFailed = computed(() => ['echoue', 'expire', 'annule'].includes(data.val
       <CardTitle class="font-playfair text-2xl text-[#613213]">Votre séance est confirmée</CardTitle>
       <CardDescription>Votre acompte a été reçu. Le créneau est réservé et le contrat vous est envoyé par e-mail.
       </CardDescription>
-      <p class="text-sm text-[#9e8b8b]">Redirection vers l’accueil dans quelques secondes…</p>
+      <p class="text-sm text-[#6d5b4e]">Redirection vers l’accueil dans quelques secondes…</p>
       <Button as-child variant="outline">
         <NuxtLink to="/">Revenir à l’accueil</NuxtLink>
       </Button>

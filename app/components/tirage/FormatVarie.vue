@@ -23,7 +23,7 @@ const presta = [
     <CardTitle class="text-xl md:text-2xl font-bold mb-4 text-[#613213] font-playfair">
       Une gamme de formats variés
     </CardTitle>
-    <CardDescription class="text-[#9e8b8b]">
+    <CardDescription class="text-[#6d5b4e]">
       Tirage d'art sur papier traditionnel
     </CardDescription>
     <div class="flex flex-col md:flex-row gap-6 mt-6">
@@ -38,13 +38,13 @@ const presta = [
             <div class="flex justify-between items-center">
               <div>
                 <CardDescription class="mb-1">Format</CardDescription>
-                <CardContent class="p-0 font-medium text-[#9e8b8b]">
+                <CardContent class="p-0 font-medium text-[#6d5b4e]">
                   {{ prestas.name }}
                 </CardContent>
               </div>
               <div>
                 <CardDescription class="mb-1">Prix</CardDescription>
-                <CardContent class="p-0 font-medium text-[#9e8b8b]">
+                <CardContent class="p-0 font-medium text-[#6d5b4e]">
                   {{ prestas.price }}
                 </CardContent>
               </div>
@@ -55,10 +55,10 @@ const presta = [
     </div>
     <CardFooter class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
       <div>
-        <p class="p-0 font-medium text-[#9e8b8b]">
+        <p class="p-0 font-medium text-[#6d5b4e]">
           Vous avez la possibilité de choisir avec ou sans marge.
         </p>
-        <p class="p-0 font-medium text-xs text-[#9e8b8b]">
+        <p class="p-0 font-medium text-xs text-[#6d5b4e]">
           * Tous les prix sont hors taxes
         </p>
       </div>

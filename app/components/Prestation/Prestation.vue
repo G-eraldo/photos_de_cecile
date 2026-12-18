@@ -1,6 +1,6 @@
 <script setup>
 import { Button, buttonVariants } from '@/components/ui/button'
-import { Card, CardContent, CardTitle } from '@/components/ui/card'
+import { Card, CardContent } from '@/components/ui/card'
 import {
   Dialog,
   DialogClose,
@@ -103,9 +103,9 @@ const formatPrice = (price) => {
 
   <!-- Prestations -->
   <Card v-else class="mx-auto max-w-6xl p-4 md:p-6">
-    <CardTitle class="mb-4 font-playfair text-2xl font-bold text-[#613213] md:text-3xl">
+    <h2 class="leading-none mb-4 font-playfair text-2xl font-bold text-[#613213] md:text-3xl">
       Trouvons la séance qui vous ressemble
-    </CardTitle>
+    </h2>
 
     <div v-if="prestationsList.length" class="mt-4 md:mt-6">
 
@@ -115,7 +115,7 @@ const formatPrice = (price) => {
           Informations
         </h3>
 
-        <div class="space-y-2 text-sm md:text-base text-[#9e8b8b] leading-relaxed">
+        <div class="space-y-2 text-sm md:text-base text-[#6d5b4e] leading-relaxed">
           <p>
             Toutes les photos livrées sont retouchées.
           </p>
@@ -161,7 +161,7 @@ const formatPrice = (price) => {
             </CardContent>
 
             <!-- Description -->
-            <CardContent class="p-0 font-medium text-sm text-[#9e8b8b] mb-5">
+            <CardContent class="p-0 font-medium text-sm text-[#6d5b4e] mb-5">
               {{ prestas.description }}
             </CardContent>
 
@@ -184,7 +184,7 @@ const formatPrice = (price) => {
             </div>
 
             <!-- Pas de formule -->
-            <div v-else class="mb-5 text-sm text-[#9e8b8b]">
+            <div v-else class="mb-5 text-sm text-[#6d5b4e]">
               Devis personnalisé
             </div>
 
@@ -214,7 +214,7 @@ const formatPrice = (price) => {
                     <div class="space-y-6 text-left">
 
                       <!-- Description -->
-                      <DialogDescription v-if="prestas.description" class="text-[#9e8b8b] whitespace-pre-line">
+                      <DialogDescription v-if="prestas.description" class="text-[#6d5b4e] whitespace-pre-line">
                         {{ prestas.description }}
                       </DialogDescription>
 
@@ -239,7 +239,7 @@ const formatPrice = (price) => {
                           </div>
 
                           <!-- Informations -->
-                          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-[#9e8b8b]">
+                          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-[#6d5b4e]">
 
                             <!-- Nombre de photos -->
                             <div v-if="formule.nombre_photos" class="flex flex-col">
@@ -267,7 +267,7 @@ const formatPrice = (price) => {
 
                           <!-- Détails formule -->
                           <div v-if="formule.details" class="mt-4 pt-4 border-t border-[#e4d8d2]">
-                            <p class="text-sm text-[#9e8b8b] whitespace-pre-line leading-relaxed">
+                            <p class="text-sm text-[#6d5b4e] whitespace-pre-line leading-relaxed">
                               {{ formule.details }}
                             </p>
                           </div>
@@ -277,7 +277,7 @@ const formatPrice = (price) => {
                             formule.acompte_pourcentage !== null &&
                             formule.acompte_pourcentage !== undefined &&
                             formule.acompte_pourcentage !== ''
-                          " class="mt-4 text-sm text-[#9e8b8b]">
+                          " class="mt-4 text-sm text-[#6d5b4e]">
                             Acompte :
                             <span class="font-semibold text-[#613213]">
                               {{ formule.acompte_pourcentage }} %
@@ -290,7 +290,7 @@ const formatPrice = (price) => {
 
                       <!-- Corporate / prestation sans formule -->
                       <div v-else class="border rounded-lg p-4 border-[#e4d8d2]">
-                        <p class="text-sm text-[#9e8b8b] whitespace-pre-line leading-relaxed">
+                        <p class="text-sm text-[#6d5b4e] whitespace-pre-line leading-relaxed">
                           Un devis personnalisé sera proposé après échange.
                         </p>
                       </div>
@@ -301,7 +301,7 @@ const formatPrice = (price) => {
                           Informations sur le pack
                         </h3>
 
-                        <p class="text-sm text-[#9e8b8b] whitespace-pre-line leading-relaxed">
+                        <p class="text-sm text-[#6d5b4e] whitespace-pre-line leading-relaxed">
                           {{ prestas.pack }}
                         </p>
                       </div>
@@ -353,7 +353,7 @@ const formatPrice = (price) => {
     </div>
 
     <!-- Aucune prestation -->
-    <div v-else class="py-12 text-center text-[#9e8b8b]">
+    <div v-else class="py-12 text-center text-[#6d5b4e]">
       Aucune prestation disponible pour le moment.
     </div>
 

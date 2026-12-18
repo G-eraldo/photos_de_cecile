@@ -18,7 +18,7 @@ useSeoMeta({
     <div class="px-4 sm:px-6 lg:px-8">
       <article class="mx-auto max-w-4xl rounded-2xl bg-white px-6 py-10 shadow-sm sm:px-10 md:px-14 md:py-14">
         <header class="border-b border-[#D9D2CF] pb-8 text-center">
-          <p class="text-xs font-semibold uppercase tracking-[0.3em] text-[#9e8b8b]">
+          <p class="text-xs font-semibold uppercase tracking-[0.3em] text-[#6d5b4e]">
             Les Photos de Cécile
           </p>
 

@@ -130,7 +130,7 @@ async function submitGiftCard() {
                 alt="Aperçu du bon cadeau personnalisé" width="520" height="780" format="webp" decoding="async"
                 class="h-full w-full object-cover" />
             </div>
-            <p class="mt-3 text-center text-xs text-[#806957]">{{ deliveryMessage }}</p>
+            <p class="mt-3 text-center text-xs text-[#6d5b4e]">{{ deliveryMessage }}</p>
           </div>
 
           <div class="max-w-xl p-7!">
@@ -175,7 +175,7 @@ async function submitGiftCard() {
                   :class="delivery === choice.value ? 'border-[#503d30] bg-[#f5eeea]' : 'border-[#b9aa9c] hover:border-[#503d30]'"
                   @click="delivery = choice.value">
                   <span class="block text-sm font-medium">{{ choice.label }}</span><span
-                    class="mt-1 block text-xs leading-5 text-[#806957]">{{ choice.description }}</span>
+                    class="mt-1 block text-xs leading-5 text-[#6d5b4e]">{{ choice.description }}</span>
                 </button>
               </div>
             </div>
@@ -191,7 +191,7 @@ async function submitGiftCard() {
               <div class="mt-4 grid gap-2"><Label for="gift-beneficiaire">Prénom du bénéficiaire</Label><Input
                   id="gift-beneficiaire" v-model="beneficiaire" required /></div>
               <div class="mt-4 grid gap-2"><Label for="gift-message">Votre message <span
-                    class="text-[#806957]">(facultatif)</span></Label><Textarea id="gift-message" v-model="message"
+                    class="text-[#6d5b4e]">(facultatif)</span></Label><Textarea id="gift-message" v-model="message"
                   :maxlength="250" rows="4" placeholder="Un petit mot pour accompagner ce cadeau…" /></div>
               <div class="mt-4 grid gap-2"><Label for="gift-email">Votre e-mail</Label><Input id="gift-email"
                   v-model="email" type="email" autocomplete="email" required /></div>
