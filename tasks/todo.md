@@ -609,7 +609,7 @@ Revue du 19 décembre 2026 : sur l’accueil mobile simulé, les images chargée
 - [x] Rendre le menu lisible sur les pages sans photo et sur les photos claires.
 - [x] Corriger l’ordre des titres et servir les images restantes en WebP.
 - [x] Vérifier le build, les tests et Lighthouse.
-- [ ] Foncer le bouton par défaut (`components/ui/button`), après confirmation.
+- [x] Boutons : couleur d’origine conservée, à la demande de Geraldo.
 - [ ] Activer la compression des fichiers en production, après confirmation.
 
 Revue du 19 décembre 2026 : Lighthouse mobile local donne 100 en accessibilité sur sept des neuf pages contrôlées. Contact et Prestations restent à 96 à cause du bouton par défaut.
