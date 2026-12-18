@@ -20,7 +20,7 @@ const links = [
     <div class="mx-auto max-w-5xl px-4 sm:px-6">
       <div class="flex justify-center">
         <NuxtLink to="/" aria-label="Accueil">
-          <NuxtImg src="/images/logo.png" alt="Les Photos de Cécile" width="220" height="118"
+          <NuxtImg src="/images/logo.png" alt="Les Photos de Cécile" width="220" height="118" format="webp" loading="lazy"
             class="h-20 w-auto object-contain" />
         </NuxtLink>
       </div>
