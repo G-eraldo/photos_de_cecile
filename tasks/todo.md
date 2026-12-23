@@ -496,7 +496,7 @@ Revue : ancienne URL du produit baryté vérifiée en HTTP local (200 après red
 - [x] Contrôler les réponses HTTP publiques, robots, sitemap, redirections et refus Strapi anonymes.
 - [x] Interroger npm audit pour les deux applications et conserver les résultats.
 - [x] Reproduire localement le refus Resend mal traité et le jeton panier expiré.
-- [x] Rédiger le rapport priorisé : `tasks/audit-2026-09-08/rapport.md`.
+- [x] Rédiger le rapport priorisé : `SEO/les_photos_de_cecile/audit-2026-09-08/rapport.md`.
 
 Avis : pas de feu vert pour les ventes/réservations, indépendamment de Mollie test. Aucun code applicatif changé. Les vérifications complètes navigateur, hébergement, sauvegardes et parcours externes restent nécessaires ; elles ne sont pas présentées comme réalisées.
 
